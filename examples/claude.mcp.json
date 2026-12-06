@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "enrosa": {
+      "type": "http",
+      "url": "${APP_BASE_URL:-http://127.0.0.1:3003}/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${APP_AGENT_TOKEN}"
+      }
+    }
+  }
+}

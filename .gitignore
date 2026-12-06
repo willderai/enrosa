@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+.vercel/
+.eve/
+coverage/
+artifacts/
+.output/
+*.tsbuildinfo
+.data/
+__pycache__/
+*.pyc
